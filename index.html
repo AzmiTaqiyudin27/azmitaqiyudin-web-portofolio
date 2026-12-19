@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Azmi Taqiyudin — Junior Data Analyst</title>
+  <meta name="description" content="Portfolio resmi Azmi Taqiyudin, Junior Data Analyst lulusan Informatika Universitas Jenderal Soedirman. Turn raw data into structured understanding." />
+  <meta name="theme-color" content="#4F46E5" />
+
+  <!-- PWA Manifest & Icon -->
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./assets/avatar-at.svg" />
+
+  <!-- Google Fonts: Plus Jakarta Sans (Heading) & Inter (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Native CSS -->
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#hero" data-i18n="skip">Lewati ke konten utama</a>
+
+  <!-- Sticky Blur Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="Azmi Taqiyudin">
+        <span class="brand-mark">AT</span>
+        <span class="brand-name">Azmi Taqiyudin</span>
+      </a>
+
+      <nav class="nav-links" id="nav-menu" aria-label="Navigasi utama">
+        <a href="#profile" class="nav-link" data-i18n="nav_profile">Profil</a>
+        <a href="#educations" class="nav-link" data-i18n="nav_education">Pendidikan</a>
+        <a href="#experiences" class="nav-link" data-i18n="nav_experience">Pengalaman</a>
+        <a href="#skills-projects" class="nav-link" data-i18n="nav_skills">Keahlian &amp; Proyek</a>
+        <a href="#awards" class="nav-link" data-i18n="nav_awards">Sertifikasi</a>
+        <a href="#contact" class="nav-link" data-i18n="nav_contact">Kontak</a>
+      </nav>
+
+      <div class="nav-controls">
+        <button type="button" class="control-btn" id="lang-toggle" aria-label="Ganti bahasa ID atau EN" title="Ganti Bahasa">
+          <span id="lang-label">ID</span>
+        </button>
+        <button type="button" class="control-btn" id="theme-toggle" aria-label="Ganti tema terang atau gelap" title="Ganti Tema">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button type="button" class="control-btn menu-toggle" id="menu-toggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="nav-menu">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section 1: Hero (Split Hero) -->
+    <section class="section hero-section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-meta">
+            <span class="badge badge-accent">Junior Data Analyst</span>
+            <span class="badge badge-neutral">Banyumas</span>
+          </div>
+          <h1 class="hero-title">Azmi Taqiyudin</h1>
+          <p class="hero-tagline" data-i18n="hero_tagline">Turn raw data into structured understanding</p>
+          <p class="hero-highlight">
+            <span class="highlight-dot" aria-hidden="true"></span>
+            <span data-i18n="hero_highlight">Magang Data Analyst — Bank Syariah Indonesia</span>
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary" data-i18n="hero_cta_contact">Hubungi Saya</a>
+            <a href="https://github.com/AzmiTaqiyudin27/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" data-i18n="hero_cta_github">Lihat GitHub</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="avatar-frame" aria-label="Avatar inisial Azmi Taqiyudin">
+            <div class="frame-geo frame-geo-back" aria-hidden="true"></div>
+            <div class="frame-geo frame-geo-accent" aria-hidden="true"></div>
+            <img
+              src="./assets/avatar-at.svg"
+              alt="Initial Avatar Azmi Taqiyudin (AT)"
+              class="avatar-img"
+              width="320"
+              height="320"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Profile -->
+    <section class="section section-alt" id="profile">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="kicker_profile">01 / PROFIL</span>
+          <h2 class="section-title" data-i18n="title_profile">Tentang Saya</h2>
+        </div>
+
+        <div class="card profile-card">
+          <p class="profile-bio" data-i18n="profile_bio">
+            Sebagai lulusan Informatika dari Universitas Jenderal Soedirman, saya memiliki antusiasme dan komitmen untuk mengembangkan pemahaman serta keterampilan di bidang teknologi, khususnya data. Saya memahami dasar-dasar persiapan data menggunakan Microsoft Excel, SQL, dan Python, analisis data eksploratif (EDA), serta visualisasi data menggunakan Tableau dan Power BI.
+          </p>
+          <div class="grid-3 profile-facts">
+            <div class="fact-item">
+              <span class="fact-label" data-i18n="fact_role_label">Target Karier</span>
+              <strong class="fact-value">Junior Data Analyst</strong>
+            </div>
+            <div class="fact-item">
+              <span class="fact-label" data-i18n="fact_location_label">Domisili</span>
+              <strong class="fact-value">Banyumas</strong>
+            </div>
+            <div class="fact-item">
+              <span class="fact-label" data-i18n="fact_degree_label">Pendidikan</span>
+              <strong class="fact-value">S.Kom. Informatika — UNSOED</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Educations -->
+    <section class="section" id="educations">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="kicker_education">02 / PENDIDIKAN</span>
+          <h2 class="section-title" data-i18n="title_education">Riwayat Pendidikan</h2>
+        </div>
+
+        <article class="card entry-card">
+          <div class="entry-top">
+            <div>
+              <h3 class="entry-title">Universitas Jenderal Soedirman</h3>
+              <p class="entry-subtitle" data-i18n="edu_degree">S.Kom. / Informatika</p>
+            </div>
+            <span class="badge badge-neutral">2020–2025</span>
+          </div>
+          <div class="entry-meta">
+            <span class="badge badge-accent" data-i18n="edu_gpa">IPK 3.81</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 4: Experiences -->
+    <section class="section section-alt" id="experiences">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="kicker_experience">03 / PENGALAMAN</span>
+          <h2 class="section-title" data-i18n="title_experience">Pengalaman</h2>
+        </div>
+
+        <article class="card entry-card">
+          <div class="entry-top">
+            <div>
+              <h3 class="entry-title" data-i18n="exp_role">Magang Data Analyst</h3>
+              <p class="entry-subtitle">Bank Syariah Indonesia</p>
+            </div>
+            <span class="badge badge-accent" data-i18n="exp_badge">Pengalaman Magang</span>
+          </div>
+          <p class="entry-note" data-i18n="exp_note">
+            Pengalaman magang sebagai Data Analyst di Bank Syariah Indonesia.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 5: Skills & Projects -->
+    <section class="section" id="skills-projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="kicker_skills">04 / KEAHLIAN &amp; PROYEK</span>
+          <h2 class="section-title" data-i18n="title_skills">Keahlian Inti</h2>
+        </div>
+
+        <div class="grid-3 skills-grid">
+          <article class="card skill-card">
+            <h3 class="card-title" data-i18n="skill_cat_prep">Persiapan Data</h3>
+            <p class="card-desc" data-i18n="skill_desc_prep">Dasar pengolahan, pembersihan, dan pengelolaan data terstruktur.</p>
+            <ul class="tag-list">
+              <li class="tag">Microsoft Excel</li>
+              <li class="tag">SQL</li>
+              <li class="tag">Python</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card">
+            <h3 class="card-title" data-i18n="skill_cat_eda">Analisis Data</h3>
+            <p class="card-desc" data-i18n="skill_desc_eda">Eksplorasi pola, struktur, dan pemahaman awal dari data mentah.</p>
+            <ul class="tag-list">
+              <li class="tag">Exploratory Data Analysis (EDA)</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card">
+            <h3 class="card-title" data-i18n="skill_cat_viz">Visualisasi Data</h3>
+            <p class="card-desc" data-i18n="skill_desc_viz">Penyajian insight data secara visual dan mudah dipahami.</p>
+            <ul class="tag-list">
+              <li class="tag">Tableau</li>
+              <li class="tag">Power BI</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="subsection-header">
+          <h2 class="section-title" data-i18n="title_projects">Proyek</h2>
+        </div>
+
+        <article class="card empty-state-card">
+          <h3 class="card-title" data-i18n="projects_title">Daftar Proyek Sedang Dikurasi</h3>
+          <p class="card-desc" data-i18n="projects_desc">
+            Studi kasus proyek akan ditampilkan di sini segera setelah dipublikasikan. Untuk saat ini, repository dan eksplorasi kode dapat dilihat langsung melalui GitHub.
+          </p>
+          <a href="https://github.com/AzmiTaqiyudin27/" class="inline-link" target="_blank" rel="noopener noreferrer" data-i18n="projects_link">
+            Kunjungi GitHub AzmiTaqiyudin27 &rarr;
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 6: Awards & Certifications -->
+    <section class="section section-alt" id="awards">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="kicker_awards">05 / PENGHARGAAN &amp; SERTIFIKASI</span>
+          <h2 class="section-title" data-i18n="title_awards">Penghargaan &amp; Sertifikasi</h2>
+        </div>
+
+        <article class="card empty-state-card">
+          <h3 class="card-title" data-i18n="awards_empty_title">Belum Ada Data Ditambahkan</h3>
+          <p class="card-desc" data-i18n="awards_empty_desc">
+            Bagian ini disiapkan untuk menampilkan penghargaan akademik maupun sertifikasi profesional yang terverifikasi.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 7: Contact & CTA -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="kicker_contact">06 / KONTAK</span>
+          <h2 class="section-title" data-i18n="title_contact">Mari Terhubung</h2>
+          <p class="section-lead" data-i18n="contact_lead">
+            Terbuka untuk peluang Junior Data Analyst, kolaborasi data, maupun diskusi profesional.
+          </p>
+        </div>
+
+        <div class="grid-3 contact-grid">
+          <article class="card contact-card">
+            <span class="fact-label">Email</span>
+            <a href="mailto:aztaqiyudin@gmail.com" class="inline-link contact-link">aztaqiyudin@gmail.com</a>
+            <button type="button" class="btn btn-secondary btn-sm" id="copy-email-btn" data-email="aztaqiyudin@gmail.com" data-i18n="copy_email">
+              Salin Email
+            </button>
+          </article>
+
+          <article class="card contact-card">
+            <span class="fact-label">LinkedIn</span>
+            <a href="https://www.linkedin.com/in/aztaqiyudin" class="inline-link contact-link" target="_blank" rel="noopener noreferrer">
+              linkedin.com/in/aztaqiyudin
+            </a>
+            <span class="card-desc" data-i18n="contact_linkedin_desc">Profil profesional &amp; jaringan karier.</span>
+          </article>
+
+          <article class="card contact-card">
+            <span class="fact-label">GitHub</span>
+            <a href="https://github.com/AzmiTaqiyudin27/" class="inline-link contact-link" target="_blank" rel="noopener noreferrer">
+              github.com/AzmiTaqiyudin27
+            </a>
+            <span class="card-desc" data-i18n="contact_github_desc">Repository kode &amp; proyek data.</span>
+          </article>
+
+          <article class="card contact-card">
+            <span class="fact-label">Instagram</span>
+            <a href="https://www.instagram.com/aztaqiyudin/" class="inline-link contact-link" target="_blank" rel="noopener noreferrer">
+              instagram.com/aztaqiyudin
+            </a>
+            <span class="card-desc" data-i18n="contact_ig_desc">Tautan media sosial.</span>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; <span id="current-year">2026</span> Azmi Taqiyudin. <span data-i18n="footer_note">Banyumas · Junior Data Analyst</span></p>
+      <a href="#hero" class="inline-link" data-i18n="back_to_top">Kembali ke atas &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Vanilla JS -->
+  <script src="./script.js" defer></script>
+</body>
+</html>
