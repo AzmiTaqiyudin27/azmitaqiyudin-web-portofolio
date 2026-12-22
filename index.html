@@ -4,12 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Azmi Taqiyudin — Junior Data Analyst</title>
-  <meta name="description" content="Portfolio resmi Azmi Taqiyudin, Junior Data Analyst lulusan Informatika Universitas Jenderal Soedirman. Turn raw data into structured understanding." />
-  <meta name="theme-color" content="#4F46E5" />
+  <meta name="description" content="Portfolio profesional Azmi Taqiyudin, Junior Data Analyst lulusan S-1 Informatika Universitas Jenderal Soedirman dengan pengalaman magang Data Analyst di Bank Syariah Indonesia." />
+  <meta property="og:title" content="Azmi Taqiyudin — Junior Data Analyst" />
+  <meta property="og:description" content="Turn raw data into structured understanding. Terampil dalam Microsoft Excel, SQL, Python, Tableau, dan Power BI." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#1A73E8" />
 
-  <!-- PWA Manifest & Icon -->
+  <!-- PWA Manifest & Favicon -->
   <link rel="manifest" href="./manifest.json" />
-  <link rel="icon" type="image/svg+xml" href="./photo.jpg" />
+  <link rel="icon" type="image/svg+xml" href="./assets/avatar-at.svg" />
 
   <!-- Google Fonts: Plus Jakarta Sans (Heading) & Inter (Body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -22,7 +25,7 @@
 <body>
   <a class="skip-link" href="#hero" data-i18n="skip">Lewati ke konten utama</a>
 
-  <!-- Sticky Blur Navbar -->
+  <!-- Sticky Navbar -->
   <header class="navbar" id="navbar">
     <div class="container nav-inner">
       <a href="#hero" class="brand" aria-label="Azmi Taqiyudin">
@@ -68,32 +71,43 @@
     <section class="section hero-section" id="hero">
       <div class="container hero-grid">
         <div class="hero-content">
-          <div class="hero-meta">
-            <span class="badge badge-accent">Junior Data Analyst</span>
-            <span class="badge badge-neutral">Banyumas</span>
-          </div>
+          <p class="hero-role" data-i18n="hero_role">Junior Data Analyst &middot; Banyumas, Indonesia</p>
           <h1 class="hero-title">Azmi Taqiyudin</h1>
-          <p class="hero-tagline" data-i18n="hero_tagline">Turn raw data into structured understanding</p>
-          <p class="hero-highlight">
-            <span class="highlight-dot" aria-hidden="true"></span>
-            <span data-i18n="hero_highlight">Magang Data Analyst — Bank Syariah Indonesia</span>
+          <p class="hero-tagline" data-i18n="hero_tagline">Mengubah data mentah menjadi pemahaman yang terstruktur.</p>
+          <p class="hero-proof" data-i18n="hero_proof">
+            Lulusan S-1 Informatika UNSOED (IPK 3,81) dengan pengalaman magang Data Analyst di Bank Syariah Indonesia (Predikat: Sangat Baik). Terampil dalam pengolahan data menggunakan Excel, SQL, &amp; Python serta dashboard interaktif Tableau &amp; Power BI.
           </p>
           <div class="hero-actions">
-            <a href="#contact" class="btn btn-primary" data-i18n="hero_cta_contact">Hubungi Saya</a>
-            <a href="https://github.com/AzmiTaqiyudin27/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" data-i18n="hero_cta_github">Lihat GitHub</a>
+            <a href="./assets/cv-azmi-taqiyudin.pdf" download="CV-Azmi-Taqiyudin.pdf" class="btn btn-primary">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span data-i18n="hero_cta_cv">Unduh CV (PDF)</span>
+            </a>
+            <a href="./assets/portofolio-azmi-taqiyudin.pptx" download="Portofolio-Azmi-Taqiyudin.pptx" class="btn btn-secondary">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+              <span data-i18n="hero_cta_ppt">Unduh Deck (PPTX)</span>
+            </a>
+            <a href="#contact" class="btn btn-secondary" data-i18n="hero_cta_contact">Hubungi Saya</a>
+            <a href="https://github.com/AzmiTaqiyudin27/" class="btn btn-ghost" target="_blank" rel="noopener noreferrer" data-i18n="hero_cta_github">GitHub &rarr;</a>
           </div>
         </div>
 
         <div class="hero-visual">
-          <div class="avatar-frame" aria-label="Avatar inisial Azmi Taqiyudin">
-            <div class="frame-geo frame-geo-back" aria-hidden="true"></div>
-            <div class="frame-geo frame-geo-accent" aria-hidden="true"></div>
+          <div class="avatar-frame">
             <img
-              src="./photo.jpg"
-              alt="Initial Avatar Azmi Taqiyudin (AT)"
+              src="./assets/foto.png"
+              alt="Foto profil Azmi Taqiyudin"
               class="avatar-img"
-              width="320"
-              height="320"
+              width="240"
+              height="240"
+              onerror="this.onerror=null;this.src='./assets/avatar-at.svg';"
             />
           </div>
         </div>
@@ -104,28 +118,31 @@
     <section class="section section-alt" id="profile">
       <div class="container">
         <div class="section-header">
-          <span class="section-kicker" data-i18n="kicker_profile">01 / PROFIL</span>
           <h2 class="section-title" data-i18n="title_profile">Tentang Saya</h2>
         </div>
 
-        <div class="card profile-card">
+        <div class="editorial-block">
           <p class="profile-bio" data-i18n="profile_bio">
-            Sebagai lulusan Informatika dari Universitas Jenderal Soedirman, saya memiliki antusiasme dan komitmen untuk mengembangkan pemahaman serta keterampilan di bidang teknologi, khususnya data. Saya memahami dasar-dasar persiapan data menggunakan Microsoft Excel, SQL, dan Python, analisis data eksploratif (EDA), serta visualisasi data menggunakan Tableau dan Power BI.
+            Sebagai lulusan S-1 Informatika dari Universitas Jenderal Soedirman, saya berfokus pada pengembangan karier di bidang Data Analytics dan Business Intelligence. Saya menguasai dasar persiapan data menggunakan Microsoft Excel, SQL, dan Python untuk analisis data, analisis data eksploratif (EDA), serta visualisasi dashboard interaktif dengan Tableau dan Power BI. Pengalaman magang sebagai Data Analyst di Bank Syariah Indonesia membantu saya terbiasa mengubah data mentah menjadi insight yang mudah dipahami serta memangkas waktu pengolahan data dan pelaporan sekitar 30–50%.
           </p>
-          <div class="grid-3 profile-facts">
+          <dl class="facts-row">
             <div class="fact-item">
-              <span class="fact-label" data-i18n="fact_role_label">Target Karier</span>
-              <strong class="fact-value">Junior Data Analyst</strong>
+              <dt class="fact-label" data-i18n="fact_role_label">Fokus Karier</dt>
+              <dd class="fact-value">Junior Data Analyst</dd>
             </div>
             <div class="fact-item">
-              <span class="fact-label" data-i18n="fact_location_label">Domisili</span>
-              <strong class="fact-value">Banyumas</strong>
+              <dt class="fact-label" data-i18n="fact_location_label">Domisili</dt>
+              <dd class="fact-value">Banyumas, Jawa Tengah</dd>
             </div>
             <div class="fact-item">
-              <span class="fact-label" data-i18n="fact_degree_label">Pendidikan</span>
-              <strong class="fact-value">S.Kom. Informatika — UNSOED</strong>
+              <dt class="fact-label" data-i18n="fact_degree_label">Pendidikan</dt>
+              <dd class="fact-value" data-i18n="fact_degree_val">S.Kom. Informatika &mdash; UNSOED (IPK 3,81)</dd>
             </div>
-          </div>
+            <div class="fact-item">
+              <dt class="fact-label" data-i18n="fact_lang_label">Bahasa</dt>
+              <dd class="fact-value" data-i18n="fact_lang_val">Bahasa Indonesia, Bahasa Inggris</dd>
+            </div>
+          </dl>
         </div>
       </div>
     </section>
@@ -134,22 +151,27 @@
     <section class="section" id="educations">
       <div class="container">
         <div class="section-header">
-          <span class="section-kicker" data-i18n="kicker_education">02 / PENDIDIKAN</span>
-          <h2 class="section-title" data-i18n="title_education">Riwayat Pendidikan</h2>
+          <h2 class="section-title" data-i18n="title_education">Pendidikan</h2>
         </div>
 
-        <article class="card entry-card">
-          <div class="entry-top">
-            <div>
-              <h3 class="entry-title">Universitas Jenderal Soedirman</h3>
-              <p class="entry-subtitle" data-i18n="edu_degree">S.Kom. / Informatika</p>
+        <div class="timeline-list">
+          <article class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-period">2020 &ndash; 2025</span>
+              <span class="timeline-highlight" data-i18n="edu_gpa">IPK 3,81 / 4,00</span>
             </div>
-            <span class="badge badge-neutral">2020–2025</span>
-          </div>
-          <div class="entry-meta">
-            <span class="badge badge-accent" data-i18n="edu_gpa">IPK 3.81</span>
-          </div>
-        </article>
+            <div class="timeline-body">
+              <h3 class="entry-title">Universitas Jenderal Soedirman</h3>
+              <p class="entry-subtitle" data-i18n="edu_degree">S-1 Informatika (S.Kom.) &middot; Data Analytics &amp; Business Intelligence</p>
+              <p class="entry-note" data-i18n="edu_thesis">
+                Topik Skripsi: Sistem Pelaporan Keamanan dan Audit Sistem Informasi Berbasis Website di Universitas Jenderal Soedirman.
+              </p>
+              <p class="entry-note" data-i18n="edu_courses">
+                Mata kuliah relevan: Probabilitas dan Statistika, Basis Data, Data Mining, Data Warehouse, dan Text Mining.
+              </p>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -157,22 +179,73 @@
     <section class="section section-alt" id="experiences">
       <div class="container">
         <div class="section-header">
-          <span class="section-kicker" data-i18n="kicker_experience">03 / PENGALAMAN</span>
-          <h2 class="section-title" data-i18n="title_experience">Pengalaman</h2>
+          <h2 class="section-title" data-i18n="title_experience">Pengalaman &amp; Organisasi</h2>
         </div>
 
-        <article class="card entry-card">
-          <div class="entry-top">
-            <div>
-              <h3 class="entry-title" data-i18n="exp_role">Magang Data Analyst</h3>
-              <p class="entry-subtitle">Bank Syariah Indonesia</p>
+        <div class="timeline-list">
+          <article class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-period" data-i18n="exp_bsi_period">Des 2025 &ndash; Jun 2026</span>
+              <span class="timeline-tag" data-i18n="exp_bsi_type">Magang &middot; Onsite</span>
             </div>
-            <span class="badge badge-accent" data-i18n="exp_badge">Pengalaman Magang</span>
-          </div>
-          <p class="entry-note" data-i18n="exp_note">
-            Pengalaman magang sebagai Data Analyst di Bank Syariah Indonesia.
-          </p>
-        </article>
+            <div class="timeline-body">
+              <h3 class="entry-title" data-i18n="exp_bsi_role">Data Analyst Intern</h3>
+              <p class="entry-subtitle">Bank Syariah Indonesia &middot; Regional Office IX Kalimantan</p>
+              <ul class="bullet-list">
+                <li data-i18n="exp_bsi_1">Melakukan data preparation (data collection, data validation, data cleaning) menggunakan Microsoft Excel untuk tim Performance &amp; Business Strategy, memangkas waktu pengolahan data sekitar 30%.</li>
+                <li data-i18n="exp_bsi_2">Membuat dashboard Dana Pihak Ketiga (DPK) menggunakan Tableau dan Power BI untuk Regional Office IX Kalimantan, memangkas waktu reporting sekitar 50%.</li>
+                <li data-i18n="exp_bsi_3">Menyusun broadcast monitoring untuk tim sales, marketing, dan customer service di bidang funding.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-period">2024</span>
+              <span class="timeline-tag" data-i18n="exp_asprak_type">Akademik</span>
+            </div>
+            <div class="timeline-body">
+              <h3 class="entry-title" data-i18n="exp_asprak_role">Staf Asisten Praktikum Kecerdasan Buatan</h3>
+              <p class="entry-subtitle" data-i18n="exp_asprak_org">Jurusan Informatika &middot; Universitas Jenderal Soedirman</p>
+              <ul class="bullet-list">
+                <li data-i18n="exp_asprak_1">Mendampingi 60 praktikan yang terbagi menjadi 3 kelas.</li>
+                <li data-i18n="exp_asprak_2">Menyampaikan 7 modul praktikum kecerdasan buatan (Logika Fuzzy Mamdani, Sistem Pakar, Jaringan Syaraf Tiruan Perceptron &amp; Backpropagation, serta Algoritma Genetika untuk TSP) menggunakan MATLAB dan Prolog, serta mengadakan sesi bimbingan tambahan di luar jadwal praktikum.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-period">2022</span>
+              <span class="timeline-tag" data-i18n="exp_org_type">Organisasi</span>
+            </div>
+            <div class="timeline-body">
+              <h3 class="entry-title" data-i18n="exp_ukm_role">Staf Departemen Personalia</h3>
+              <p class="entry-subtitle" data-i18n="exp_ukm_org">Unit Kegiatan Mahasiswa (UKM) Kewirausahaan</p>
+              <ul class="bullet-list">
+                <li data-i18n="exp_ukm_1">Mengelola data keanggotaan menggunakan Microsoft Excel.</li>
+                <li data-i18n="exp_ukm_2">Menjadi ketua program kerja internship selama 1 bulan bagi mahasiswa yang ingin mencoba menjadi anggota UKM Kewirausahaan.</li>
+                <li data-i18n="exp_ukm_3">Melakukan pendekatan personal kepada anggota yang mengalami kendala keanggotaan.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-period">2020</span>
+              <span class="timeline-tag" data-i18n="exp_org_type">Organisasi</span>
+            </div>
+            <div class="timeline-body">
+              <h3 class="entry-title" data-i18n="exp_sm_role">Staf Divisi Humas</h3>
+              <p class="entry-subtitle">Sregepmaca.id</p>
+              <ul class="bullet-list">
+                <li data-i18n="exp_sm_1">Mengakomodasi kunjungan ke panti asuhan untuk kegiatan literasi membaca dan penyerahan buku pengetahuan.</li>
+                <li data-i18n="exp_sm_2">Mengelola media sosial Instagram dan TikTok untuk menyampaikan konten informasi kepada publik.</li>
+                <li data-i18n="exp_sm_3">Mengadakan webinar online literasi membaca yang dihadiri 80 peserta dari kalangan umum.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -180,52 +253,201 @@
     <section class="section" id="skills-projects">
       <div class="container">
         <div class="section-header">
-          <span class="section-kicker" data-i18n="kicker_skills">04 / KEAHLIAN &amp; PROYEK</span>
-          <h2 class="section-title" data-i18n="title_skills">Keahlian Inti</h2>
+          <h2 class="section-title" data-i18n="title_skills">Keahlian &amp; Alat</h2>
         </div>
 
         <div class="grid-3 skills-grid">
           <article class="card skill-card">
-            <h3 class="card-title" data-i18n="skill_cat_prep">Persiapan Data</h3>
-            <p class="card-desc" data-i18n="skill_desc_prep">Dasar pengolahan, pembersihan, dan pengelolaan data terstruktur.</p>
+            <h3 class="card-title" data-i18n="skill_cat_prep">Database &amp; Persiapan Data</h3>
+            <p class="card-desc" data-i18n="skill_desc_prep">Pengambilan, validasi, dan pembersihan data terstruktur sebelum tahap analisis.</p>
             <ul class="tag-list">
-              <li class="tag">Microsoft Excel</li>
-              <li class="tag">SQL</li>
-              <li class="tag">Python</li>
+              <li class="tag">SQL (PostgreSQL, MySQL)</li>
+              <li class="tag">Data Collecting</li>
+              <li class="tag">Data Validation</li>
+              <li class="tag">Data Cleaning</li>
             </ul>
           </article>
 
           <article class="card skill-card">
-            <h3 class="card-title" data-i18n="skill_cat_eda">Analisis Data</h3>
-            <p class="card-desc" data-i18n="skill_desc_eda">Eksplorasi pola, struktur, dan pemahaman awal dari data mentah.</p>
+            <h3 class="card-title" data-i18n="skill_cat_eda">Analisis &amp; Monitoring Bisnis</h3>
+            <p class="card-desc" data-i18n="skill_desc_eda">Eksplorasi pola data serta pemantauan kinerja operasional dan funding.</p>
             <ul class="tag-list">
-              <li class="tag">Exploratory Data Analysis (EDA)</li>
+              <li class="tag">Python (Data Analysis)</li>
+              <li class="tag">Exploratory Data Analysis</li>
+              <li class="tag">Operational &amp; DPK Monitoring</li>
             </ul>
           </article>
 
           <article class="card skill-card">
-            <h3 class="card-title" data-i18n="skill_cat_viz">Visualisasi Data</h3>
-            <p class="card-desc" data-i18n="skill_desc_viz">Penyajian insight data secara visual dan mudah dipahami.</p>
+            <h3 class="card-title" data-i18n="skill_cat_viz">Visualisasi &amp; Spreadsheet</h3>
+            <p class="card-desc" data-i18n="skill_desc_viz">Penyajian insight bisnis ke dalam dashboard interaktif dan laporan siap presentasi.</p>
             <ul class="tag-list">
               <li class="tag">Tableau</li>
               <li class="tag">Power BI</li>
+              <li class="tag">Microsoft Excel</li>
+              <li class="tag">Google Workspace</li>
             </ul>
           </article>
         </div>
 
         <div class="subsection-header">
-          <h2 class="section-title" data-i18n="title_projects">Proyek</h2>
+          <h2 class="section-title" data-i18n="title_projects">Proyek Pilihan</h2>
+          <p class="section-lead" data-i18n="projects_lead">Studi kasus analisis dan visualisasi data yang dikerjakan secara terstruktur untuk mendukung pengambilan keputusan.</p>
         </div>
 
-        <article class="card empty-state-card">
-          <h3 class="card-title" data-i18n="projects_title">Daftar Proyek Sedang Dikurasi</h3>
-          <p class="card-desc" data-i18n="projects_desc">
-            Studi kasus proyek akan ditampilkan di sini segera setelah dipublikasikan. Untuk saat ini, repository dan eksplorasi kode dapat dilihat langsung melalui GitHub.
-          </p>
-          <a href="https://github.com/AzmiTaqiyudin27/" class="inline-link" target="_blank" rel="noopener noreferrer" data-i18n="projects_link">
-            Kunjungi GitHub AzmiTaqiyudin27 &rarr;
-          </a>
-        </article>
+        <div class="project-filters" role="group" aria-label="Filter proyek berdasarkan tools">
+          <button type="button" class="filter-btn active" data-filter="all" data-i18n="filter_all">Semua</button>
+          <button type="button" class="filter-btn" data-filter="excel" data-i18n="filter_excel">Excel &amp; Dashboard</button>
+          <button type="button" class="filter-btn" data-filter="sql-tableau" data-i18n="filter_sql">SQL &amp; Tableau</button>
+          <button type="button" class="filter-btn" data-filter="bi" data-i18n="filter_bi">BI &amp; Reporting</button>
+        </div>
+
+        <div class="grid-2 projects-grid">
+          <!-- Project 1: COVID-19 South Korea (SQL + Tableau Public) -->
+          <article class="card project-card project-card-media" data-categories="sql-tableau bi">
+            <button type="button" class="project-thumb-wrap project-thumb-btn" data-zoom-src="./assets/project-covid-korsel.png" data-zoom-alt="Dashboard Tableau Key Patterns of COVID-19 Spread in South Korea" aria-label="Perbesar gambar dashboard COVID-19 Korea Selatan">
+              <img
+                src="./assets/project-covid-korsel.png"
+                alt="Dashboard Tableau Key Patterns of COVID-19 Spread in South Korea"
+                class="project-thumb"
+                width="1200"
+                height="675"
+                loading="lazy"
+              />
+              <span class="thumb-zoom-badge" data-i18n="zoom_hint">Perbesar</span>
+            </button>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-type" data-i18n="proj_covid_type">Datalks Summit &middot; Tableau &amp; SQL</span>
+                <span class="project-meta">2025</span>
+              </div>
+              <h3 class="card-title" data-i18n="proj_covid_title">Pola Utama Penyebaran COVID-19 di Korea Selatan</h3>
+              <p class="card-desc" data-i18n="proj_covid_desc">
+                Analisis demografi, geografi, dan tren harian pasien COVID-19 di Korea Selatan. Puncak kasus teridentifikasi pada 5 Maret 2020 (hotspot Bonghwa &amp; Gyeongsan, Gyeongsangbuk-do); kelompok usia tertinggi 50-an (2.113 kasus), perempuan 64,66%, dan 56,72% pasien dinyatakan pulih (released).
+              </p>
+              <ul class="tag-list">
+                <li class="tag">Tableau Public</li>
+                <li class="tag">SQL</li>
+                <li class="tag">Geospatial Mapping</li>
+              </ul>
+              <div class="project-links">
+                <button type="button" class="inline-link inline-link-btn" data-case-study="covid" data-i18n="view_case_study">
+                  Detail Analisis &rarr;
+                </button>
+                <a href="https://public.tableau.com/app/profile/azmi.taqiyudin/viz/covid19inkorea/KeyPatternsofCOVID-19SpreadinSouthKoreaPatientDataAnalysis" class="inline-link inline-link-muted" target="_blank" rel="noopener noreferrer" data-i18n="proj_covid_link_viz">
+                  Lihat Dashboard Tableau
+                </a>
+                <a href="https://drive.google.com/drive/folders/1T84MGI_AtIReKyCD7APeeHWseeGmt9y2" class="inline-link inline-link-muted" target="_blank" rel="noopener noreferrer" data-i18n="proj_link_docs">
+                  Dokumentasi &amp; SQL
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: HaloMart Sales Analysis (Excel Study Case) -->
+          <article class="card project-card project-card-media" data-categories="excel">
+            <button type="button" class="project-thumb-wrap project-thumb-btn" data-zoom-src="./assets/project-halomart.png" data-zoom-alt="Ringkasan Pivot Table Analisis Data Penjualan HaloMart" aria-label="Perbesar gambar ringkasan HaloMart">
+              <img
+                src="./assets/project-halomart.png"
+                alt="Ringkasan Pivot Table Analisis Data Penjualan HaloMart"
+                class="project-thumb"
+                width="1200"
+                height="675"
+                loading="lazy"
+              />
+              <span class="thumb-zoom-badge" data-i18n="zoom_hint">Perbesar</span>
+            </button>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-type" data-i18n="proj_hm_type">Studi Kasus Excel &middot; HaloCamp</span>
+                <span class="project-meta" data-i18n="proj_hm_period">Okt &ndash; Nov 2026</span>
+              </div>
+              <h3 class="card-title" data-i18n="proj_hm_title">Analisis Data Penjualan HaloMart</h3>
+              <p class="card-desc" data-i18n="proj_hm_desc">
+                Membersihkan 121 data transaksi mentah (TRIM, PROPER, LOWER, RIGHT), menggabungkan tabel referensi (VLOOKUP, HLOOKUP, INDEX-MATCH), serta mendeteksi 3 ID duplikat dan 13 transaksi Pending (FILTER). Total penjualan bersih Rp 59.020.600 (rata-rata Rp 487.774, median Rp 270.750, rentang Rp 28.000&ndash;Rp 3.200.000) dengan kontribusi tertinggi cabang Makassar (26,8%), kategori Elektronik (38,3%), dan puncak kuartal Q3 (39,4%).
+              </p>
+              <ul class="tag-list">
+                <li class="tag">Microsoft Excel</li>
+                <li class="tag">Dynamic Arrays</li>
+                <li class="tag">Pivot Table &amp; Slicer</li>
+              </ul>
+              <div class="project-links">
+                <button type="button" class="inline-link inline-link-btn" data-case-study="halomart" data-i18n="view_case_study">
+                  Detail Analisis &rarr;
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Data Donatur PT Air Untuk Negeri (Excel Dashboard) -->
+          <article class="card project-card project-card-media" data-categories="excel">
+            <button type="button" class="project-thumb-wrap project-thumb-btn" data-zoom-src="./assets/project-donatur-aun.png" data-zoom-alt="Dashboard Excel Pengelompokan dan Pengelolaan Data Donatur" aria-label="Perbesar gambar dashboard donatur PT Air Untuk Negeri">
+              <img
+                src="./assets/project-donatur-aun.png"
+                alt="Dashboard Excel Pengelompokan dan Pengelolaan Data Donatur"
+                class="project-thumb"
+                width="1200"
+                height="675"
+                loading="lazy"
+              />
+              <span class="thumb-zoom-badge" data-i18n="zoom_hint">Perbesar</span>
+            </button>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-type" data-i18n="proj_aun_type">Analisis Excel &middot; Dashboard</span>
+                <span class="project-meta">2025</span>
+              </div>
+              <h3 class="card-title" data-i18n="proj_aun_title">Pengelompokan Data Donatur &mdash; PT Air Untuk Negeri</h3>
+              <p class="card-desc" data-i18n="proj_aun_desc">
+                Segmentasi 100 donatur dari 1.000 transaksi (total donasi Rp 4.024.300.000) periode Jan&ndash;Okt 2025 berdasarkan nominal (85 Diamond, 9 Gold, 5 Silver, 1 Bronze) dan status keterlibatan (84 Aktif / 84%, 13 Loyal / 13%, 3 Pasif / 3%), dengan kontribusi Top 5 donatur sebesar 12,9% (Rp 86 jt&ndash;Rp 135,6 jt), lengkap dengan Slicer dan Timeline interaktif.
+              </p>
+              <ul class="tag-list">
+                <li class="tag">Microsoft Excel</li>
+                <li class="tag">Customer Segmentation</li>
+                <li class="tag">Slicer &amp; Timeline</li>
+              </ul>
+              <div class="project-links">
+                <button type="button" class="inline-link inline-link-btn" data-case-study="aun" data-i18n="view_case_study">
+                  Detail Analisis &rarr;
+                </button>
+                <a href="https://drive.google.com/drive/folders/14KtnXvr39ZrQIzZY0fsksDH089R071yy" class="inline-link inline-link-muted" target="_blank" rel="noopener noreferrer" data-i18n="proj_aun_link">
+                  Lihat File &amp; Laporan (Drive)
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: DPK Dashboard (Non-NDA Summary) -->
+          <article class="card project-card project-card-media" data-categories="excel bi">
+            <div class="project-thumb-wrap nda-banner" aria-hidden="true">
+              <div class="nda-banner-inner">
+                <span class="nda-label" data-i18n="proj_dpk_badge">Private &middot; Ringkasan Non-NDA</span>
+                <p class="nda-stat" data-i18n="proj_dpk_stat">~30% Data Prep &middot; ~50% Reporting</p>
+                <span class="nda-sub" data-i18n="proj_dpk_sub">Data mentah &amp; tangkapan layar asli tidak dipublikasikan</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-type" data-i18n="proj_dpk_type">Studi Kasus Magang &middot; BSI</span>
+                <span class="project-meta" data-i18n="exp_bsi_period">Des 2025 &ndash; Jun 2026</span>
+              </div>
+              <h3 class="card-title" data-i18n="proj_dpk_title">Dashboard Monitoring Dana Pihak Ketiga (DPK)</h3>
+              <p class="card-desc" data-i18n="proj_dpk_desc">
+                Merancang alur persiapan data di Microsoft Excel serta dashboard interaktif di Tableau &amp; Power BI untuk pemantauan kinerja funding Regional Office IX Kalimantan. Membantu memangkas waktu pengerjaan data sekitar 30% dan waktu reporting sekitar 50% (tanpa menampilkan data internal perusahaan demi kepatuhan NDA).
+              </p>
+              <ul class="tag-list">
+                <li class="tag">Tableau</li>
+                <li class="tag">Power BI</li>
+                <li class="tag">Microsoft Excel</li>
+              </ul>
+              <div class="project-links">
+                <button type="button" class="inline-link inline-link-btn" data-case-study="dpk" data-i18n="view_case_study">
+                  Detail Analisis &rarr;
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -233,61 +455,109 @@
     <section class="section section-alt" id="awards">
       <div class="container">
         <div class="section-header">
-          <span class="section-kicker" data-i18n="kicker_awards">05 / PENGHARGAAN &amp; SERTIFIKASI</span>
-          <h2 class="section-title" data-i18n="title_awards">Penghargaan &amp; Sertifikasi</h2>
+          <h2 class="section-title" data-i18n="title_awards">Sertifikasi, Pelatihan &amp; Predikat</h2>
         </div>
 
-        <article class="card empty-state-card">
-          <h3 class="card-title" data-i18n="awards_empty_title">Belum Ada Data Ditambahkan</h3>
-          <p class="card-desc" data-i18n="awards_empty_desc">
-            Bagian ini disiapkan untuk menampilkan penghargaan akademik maupun sertifikasi profesional yang terverifikasi.
-          </p>
-        </article>
+        <div class="cert-list">
+          <article class="cert-item">
+            <div class="cert-main">
+              <h3 class="entry-title" data-i18n="cert_1_title">Sertifikat Pemagangan Data Analyst (Predikat: Sangat Baik)</h3>
+              <p class="entry-subtitle" data-i18n="cert_1_issuer">Kementerian Ketenagakerjaan RI (Kemnaker) &amp; Bank Syariah Indonesia &middot; Regional Office IX Kalimantan</p>
+              <p class="entry-note" data-i18n="cert_1_note">Nomor Sertifikat: MN.063.008539.03.2025 &middot; Program Pemagangan Lulusan Perguruan Tinggi (16 Des 2025 &ndash; 15 Jun 2026).</p>
+            </div>
+            <span class="cert-year">2025 &ndash; 2026</span>
+          </article>
+
+          <article class="cert-item">
+            <div class="cert-main">
+              <h3 class="entry-title">Data Analyst HaloCamp</h3>
+              <p class="entry-subtitle">Halotech Academy</p>
+              <p class="entry-note" data-i18n="cert_2_note">Pengenalan dan pendalaman Microsoft Excel serta PostgreSQL untuk analisis data.</p>
+            </div>
+            <span class="cert-year">2026</span>
+          </article>
+
+          <article class="cert-item">
+            <div class="cert-main">
+              <h3 class="entry-title">Datalks Summit Data Analyst</h3>
+              <p class="entry-subtitle">BEM UNS &amp; Maxy Academy</p>
+              <p class="entry-note" data-i18n="cert_3_note">Pengenalan dan implementasi MySQL serta Tableau untuk visualisasi data (diterbitkan 17 Sep 2025).</p>
+              <a href="https://dashboard.accredify.io/public/assertions/d92c66d7-7e01-4321-9935-0b46a6831f22" class="inline-link cert-verify-link" target="_blank" rel="noopener noreferrer" data-i18n="cert_3_verify">
+                Verifikasi Badge (Accredify) &rarr;
+              </a>
+            </div>
+            <span class="cert-year">2025</span>
+          </article>
+        </div>
       </div>
     </section>
 
     <!-- Section 7: Contact & CTA -->
     <section class="section" id="contact">
       <div class="container">
-        <div class="section-header">
-          <span class="section-kicker" data-i18n="kicker_contact">06 / KONTAK</span>
-          <h2 class="section-title" data-i18n="title_contact">Mari Terhubung</h2>
-          <p class="section-lead" data-i18n="contact_lead">
-            Terbuka untuk peluang Junior Data Analyst, kolaborasi data, maupun diskusi profesional.
-          </p>
+        <div class="section-header contact-header">
+          <div>
+            <h2 class="section-title" data-i18n="title_contact">Kontak</h2>
+            <p class="section-lead" data-i18n="contact_lead">
+              Terbuka untuk posisi Junior Data Analyst, kolaborasi pengolahan data, maupun diskusi profesional.
+            </p>
+          </div>
+          <div class="contact-cta-group">
+            <a href="./assets/cv-azmi-taqiyudin.pdf" download="CV-Azmi-Taqiyudin.pdf" class="btn btn-primary">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span data-i18n="hero_cta_cv">Unduh CV (PDF)</span>
+            </a>
+            <a href="./assets/portofolio-azmi-taqiyudin.pptx" download="Portofolio-Azmi-Taqiyudin.pptx" class="btn btn-secondary">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+              <span data-i18n="hero_cta_ppt">Unduh Deck (PPTX)</span>
+            </a>
+          </div>
         </div>
 
-        <div class="grid-3 contact-grid">
+        <div class="grid-2 contact-grid">
           <article class="card contact-card">
-            <span class="fact-label">Email</span>
+            <div class="contact-card-top">
+              <span class="fact-label">Email</span>
+              <button type="button" class="btn btn-secondary btn-sm" id="copy-email-btn" data-email="aztaqiyudin@gmail.com" data-i18n="copy_email">
+                Salin Email
+              </button>
+            </div>
             <a href="mailto:aztaqiyudin@gmail.com" class="inline-link contact-link">aztaqiyudin@gmail.com</a>
-            <button type="button" class="btn btn-secondary btn-sm" id="copy-email-btn" data-email="aztaqiyudin@gmail.com" data-i18n="copy_email">
-              Salin Email
-            </button>
           </article>
 
           <article class="card contact-card">
-            <span class="fact-label">LinkedIn</span>
+            <div class="contact-card-top">
+              <span class="fact-label">LinkedIn</span>
+            </div>
             <a href="https://www.linkedin.com/in/aztaqiyudin" class="inline-link contact-link" target="_blank" rel="noopener noreferrer">
-              linkedin.com/in/aztaqiyudin
+              linkedin.com/in/aztaqiyudin &rarr;
             </a>
-            <span class="card-desc" data-i18n="contact_linkedin_desc">Profil profesional &amp; jaringan karier.</span>
           </article>
 
           <article class="card contact-card">
-            <span class="fact-label">GitHub</span>
+            <div class="contact-card-top">
+              <span class="fact-label">GitHub</span>
+            </div>
             <a href="https://github.com/AzmiTaqiyudin27/" class="inline-link contact-link" target="_blank" rel="noopener noreferrer">
-              github.com/AzmiTaqiyudin27
+              github.com/AzmiTaqiyudin27 &rarr;
             </a>
-            <span class="card-desc" data-i18n="contact_github_desc">Repository kode &amp; proyek data.</span>
           </article>
 
           <article class="card contact-card">
-            <span class="fact-label">Instagram</span>
+            <div class="contact-card-top">
+              <span class="fact-label">Instagram</span>
+            </div>
             <a href="https://www.instagram.com/aztaqiyudin/" class="inline-link contact-link" target="_blank" rel="noopener noreferrer">
-              instagram.com/aztaqiyudin
+              instagram.com/aztaqiyudin &rarr;
             </a>
-            <span class="card-desc" data-i18n="contact_ig_desc">Tautan media sosial.</span>
           </article>
         </div>
       </div>
@@ -296,10 +566,33 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <p class="footer-copy">&copy; <span id="current-year">2026</span> Azmi Taqiyudin. <span data-i18n="footer_note">Banyumas · Junior Data Analyst</span></p>
+      <p class="footer-copy">&copy; <span id="current-year">2026</span> Azmi Taqiyudin &middot; <span data-i18n="footer_note">Banyumas, Indonesia</span></p>
       <a href="#hero" class="inline-link" data-i18n="back_to_top">Kembali ke atas &uarr;</a>
     </div>
   </footer>
+
+  <!-- Case Study Modal -->
+  <div class="modal-backdrop" id="case-study-modal" hidden role="dialog" aria-modal="true" aria-labelledby="cs-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="project-type" id="cs-type"></span>
+          <h3 class="modal-title" id="cs-title"></h3>
+        </div>
+        <button type="button" class="icon-btn modal-close" id="cs-close" aria-label="Tutup">&times;</button>
+      </div>
+      <div class="modal-body" id="cs-body"></div>
+    </div>
+  </div>
+
+  <!-- Image Lightbox Modal -->
+  <div class="modal-backdrop" id="lightbox-modal" hidden role="dialog" aria-modal="true" aria-label="Pratinjau Gambar Dashboard">
+    <div class="lightbox-dialog">
+      <button type="button" class="icon-btn modal-close lightbox-close" id="lightbox-close" aria-label="Tutup">&times;</button>
+      <img id="lightbox-img" src="" alt="" class="lightbox-img" />
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
 
   <!-- Vanilla JS -->
   <script src="./script.js" defer></script>

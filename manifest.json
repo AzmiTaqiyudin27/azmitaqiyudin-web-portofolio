@@ -1,0 +1,17 @@
+{
+  "name": "Azmi Taqiyudin — Junior Data Analyst",
+  "short_name": "Azmi Portfolio",
+  "description": "Portfolio profesional Azmi Taqiyudin, Junior Data Analyst. Turn raw data into structured understanding.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#1A73E8",
+  "icons": [
+    {
+      "src": "./assets/avatar-at.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
